@@ -1,0 +1,33 @@
+﻿# Exclude all generated outputs
+Output/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+*-checkpoint.ipynb
+*-checkpoint.py
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Restricted source datasets
+*.dta
+*.sav
+*.parquet
+*.xlsx
+*.xls
+
+# Sensitive files and credentials
+.env
+.env.*
+*.pem
+*.key
+secrets/
+credentials/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
